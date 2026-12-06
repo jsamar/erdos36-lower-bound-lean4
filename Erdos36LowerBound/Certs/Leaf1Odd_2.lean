@@ -15,37 +15,7 @@ limitations under the License.
 -/
 module
 
-public import Erdos36LowerBound.Certs.Leaf1Data
-
-@[expose] public section
-
-namespace Erdos36.Certs.Leaf1
-
-open Erdos36.CertKernel
-
-theorem h_gersh_o_12_k0 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 96 bRevGroups_o uSumGroups_o ((pF8_o_12.drop 0).take 2) ((uS8_o_12.drop 0).take 2) = true := by decide
-theorem h_gersh_o_12_k2 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 98 bRevGroups_o uSumGroups_o ((pF8_o_12.drop 2).take 2) ((uS8_o_12.drop 2).take 2) = true := by decide
-theorem h_gersh_o_12_k4 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 100 bRevGroups_o uSumGroups_o ((pF8_o_12.drop 4).take 2) ((uS8_o_12.drop 4).take 2) = true := by decide
-theorem h_gersh_o_12_k6 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 102 bRevGroups_o uSumGroups_o ((pF8_o_12.drop 6).take 2) ((uS8_o_12.drop 6).take 2) = true := by decide
-theorem h_gersh_o_13_k0 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 104 bRevGroups_o uSumGroups_o ((pF8_o_13.drop 0).take 2) ((uS8_o_13.drop 0).take 2) = true := by decide
-theorem h_gersh_o_13_k2 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 106 bRevGroups_o uSumGroups_o ((pF8_o_13.drop 2).take 2) ((uS8_o_13.drop 2).take 2) = true := by decide
-theorem h_gersh_o_13_k4 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 108 bRevGroups_o uSumGroups_o ((pF8_o_13.drop 4).take 2) ((uS8_o_13.drop 4).take 2) = true := by decide
-theorem h_gersh_o_13_k6 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 110 bRevGroups_o uSumGroups_o ((pF8_o_13.drop 6).take 2) ((uS8_o_13.drop 6).take 2) = true := by decide
-theorem h_gersh_o_14_k0 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 112 bRevGroups_o uSumGroups_o ((pF8_o_14.drop 0).take 2) ((uS8_o_14.drop 0).take 2) = true := by decide
-theorem h_gersh_o_14_k2 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 114 bRevGroups_o uSumGroups_o ((pF8_o_14.drop 2).take 2) ((uS8_o_14.drop 2).take 2) = true := by decide
-theorem h_gersh_o_14_k4 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 116 bRevGroups_o uSumGroups_o ((pF8_o_14.drop 4).take 2) ((uS8_o_14.drop 4).take 2) = true := by decide
-theorem h_gersh_o_14_k6 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 118 bRevGroups_o uSumGroups_o ((pF8_o_14.drop 6).take 2) ((uS8_o_14.drop 6).take 2) = true := by decide
-theorem h_gersh_o_15_k0 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 120 bRevGroups_o uSumGroups_o ((pF8_o_15.drop 0).take 2) ((uS8_o_15.drop 0).take 2) = true := by decide
-theorem h_gersh_o_15_k2 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 122 bRevGroups_o uSumGroups_o ((pF8_o_15.drop 2).take 2) ((uS8_o_15.drop 2).take 2) = true := by decide
-theorem h_gersh_o_15_k4 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 124 bRevGroups_o uSumGroups_o ((pF8_o_15.drop 4).take 2) ((uS8_o_15.drop 4).take 2) = true := by decide
-theorem h_gersh_o_15_k6 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 126 bRevGroups_o uSumGroups_o ((pF8_o_15.drop 6).take 2) ((uS8_o_15.drop 6).take 2) = true := by decide
-theorem h_gersh_o_16_k0 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 128 bRevGroups_o uSumGroups_o ((pF8_o_16.drop 0).take 2) ((uS8_o_16.drop 0).take 2) = true := by decide
-theorem h_gersh_o_16_k2 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 130 bRevGroups_o uSumGroups_o ((pF8_o_16.drop 2).take 2) ((uS8_o_16.drop 2).take 2) = true := by decide
-theorem h_gersh_o_16_k4 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 132 bRevGroups_o uSumGroups_o ((pF8_o_16.drop 4).take 2) ((uS8_o_16.drop 4).take 2) = true := by decide
-theorem h_gersh_o_16_k6 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 134 bRevGroups_o uSumGroups_o ((pF8_o_16.drop 6).take 2) ((uS8_o_16.drop 6).take 2) = true := by decide
-theorem h_gersh_o_17_k0 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 136 bRevGroups_o uSumGroups_o ((pF8_o_17.drop 0).take 2) ((uS8_o_17.drop 0).take 2) = true := by decide
-theorem h_gersh_o_17_k2 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 138 bRevGroups_o uSumGroups_o ((pF8_o_17.drop 2).take 2) ((uS8_o_17.drop 2).take 2) = true := by decide
-theorem h_gersh_o_17_k4 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 140 bRevGroups_o uSumGroups_o ((pF8_o_17.drop 4).take 2) ((uS8_o_17.drop 4).take 2) = true := by decide
-theorem h_gersh_o_17_k6 : checkRowBand8 false spec orbitBatches S_nat dKB2_o shiftMid_o 142 bRevGroups_o uSumGroups_o ((pF8_o_17.drop 6).take 2) ((uS8_o_17.drop 6).take 2) = true := by decide
-
-end Erdos36.Certs.Leaf1
+public import Erdos36LowerBound.Certs.Leaf1Odd_2_a
+public import Erdos36LowerBound.Certs.Leaf1Odd_2_b
+public import Erdos36LowerBound.Certs.Leaf1Odd_2_c
+public import Erdos36LowerBound.Certs.Leaf1Odd_2_d
