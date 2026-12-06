@@ -21,6 +21,8 @@ project:
     strictly the three standard Lean axioms [propext, Classical.choice, Quot.sound]).
   authors:
     - "J. P. Samar"
+  responsible_maintainers:
+    - "J. P. Samar"
   license: "Apache-2.0"
 
 classification:
